@@ -1,0 +1,23 @@
+{
+  "name": "ai-realestate",
+  "version": "1.0.0",
+  "description": "AI-powered real estate analyst — analyze properties, project rental income, evaluate investments, generate listings, and produce client-ready PDF reports. Includes 15 skills and 5 parallel research subagents covering comps, rental, neighborhood, investment scenarios, and market conditions.",
+  "keywords": [
+    "real-estate",
+    "property-analysis",
+    "investment",
+    "comps",
+    "rental",
+    "mortgage",
+    "BRRRR",
+    "flip",
+    "MLS",
+    "PDF-report"
+  ],
+  "author": {
+    "name": "zubair-trabzada (Claude Code skill author)"
+  },
+  "homepage": "https://github.com/zubair-trabzada/ai-realestate-claude",
+  "repository": "https://github.com/zubair-trabzada/ai-realestate-claude",
+  "license": "MIT"
+}

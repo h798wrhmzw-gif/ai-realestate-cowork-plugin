@@ -3,9 +3,28 @@
 </p>
 
 <p align="center">
-  <strong>AI-powered property research and investment analysis</strong> for Claude Code.<br/>
+  <strong>AI-powered property research and investment analysis</strong> for Claude Code <em>and Claude Cowork</em>.<br/>
   Analyze properties, estimate rental income, evaluate investment opportunities, write listings, and produce client-ready PDF reports — all from the command line.
 </p>
+
+> **Fork notice — Cowork plugin packaging**
+>
+> This repository is a fork of [`zubair-trabzada/ai-realestate-claude`](https://github.com/zubair-trabzada/ai-realestate-claude) (MIT-licensed) that adds:
+>
+> - `.claude-plugin/marketplace.json` and `.claude-plugin/plugin.json` so the bundle installs as a proper Claude Code / Cowork plugin marketplace (not just a `~/.claude/skills` copy).
+> - `skills/realestate/` mirror of the main orchestrator (so plugin auto-discovery finds it).
+> - Frontmatter normalization on 5 sub-skills (`skill:` → `name:`).
+> - Portable path resolution in `realestate-report-pdf` (`$CLAUDE_PLUGIN_ROOT` for Cowork, `~/.claude/...` for Claude Code).
+> - `INSTALL-COWORK.md` and `INSTALL-CLAUDE-CHAT.md` install guides.
+>
+> All original credit, design, and skill content belongs to **[@zubair-trabzada](https://github.com/zubair-trabzada)**. Licensed MIT — same terms as upstream. See [LICENSE](LICENSE).
+>
+> **Install (Claude Code or Cowork):**
+> ```
+> /plugin marketplace add tan2line/ai-realestate-cowork-plugin
+> /plugin install ai-realestate@ai-realestate-marketplace
+> /reload-plugins
+> ```
 
 <p align="center">
   <a href="#quick-start"><img src="https://img.shields.io/badge/install-one--liner-2d8a4e?style=for-the-badge" alt="Install"/></a>

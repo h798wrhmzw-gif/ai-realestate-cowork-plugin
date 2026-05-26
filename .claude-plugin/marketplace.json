@@ -1,0 +1,27 @@
+{
+  "name": "ai-realestate-marketplace",
+  "owner": {
+    "name": "Drew Plummer"
+  },
+  "plugins": [
+    {
+      "name": "ai-realestate",
+      "source": "./",
+      "description": "AI-powered real estate analyst — 15 skills + 5 parallel research subagents for property analysis, comps, rental income projections, neighborhood research, investment scenarios, market conditions, and client-ready PDF reports.",
+      "version": "1.0.0",
+      "author": {
+        "name": "zubair-trabzada (upstream Claude Code skill author); packaged by Drew Plummer"
+      },
+      "keywords": [
+        "real-estate",
+        "property-analysis",
+        "investment",
+        "comps",
+        "rental",
+        "BRRRR",
+        "flip",
+        "MLS"
+      ]
+    }
+  ]
+}

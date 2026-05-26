@@ -37,11 +37,25 @@ This skill activates when the user runs:
 
 First, verify the dedicated Python script exists:
 
+The PDF generator script may live in either of two locations depending on which Claude surface you're running on:
+
+- **Cowork plugin install:** `$CLAUDE_PLUGIN_ROOT/skills/realestate/scripts/generate_realestate_pdf.py`
+- **Claude Code user install:** `~/.claude/skills/realestate/scripts/generate_realestate_pdf.py`
+
+Check both. The first one that exists is the one to use in Step 5.
+
+POSIX shell (macOS / Linux / WSL / Claude Code on most platforms):
 ```bash
+ls "$CLAUDE_PLUGIN_ROOT/skills/realestate/scripts/generate_realestate_pdf.py" 2>/dev/null || \
 ls ~/.claude/skills/realestate/scripts/generate_realestate_pdf.py 2>/dev/null
 ```
 
-**If the script exists:** Use it directly (proceed to Step 2).
+Windows PowerShell (Cowork on Windows, or Claude Code on Windows):
+```powershell
+@("$env:CLAUDE_PLUGIN_ROOT\skills\realestate\scripts\generate_realestate_pdf.py", "$HOME\.claude\skills\realestate\scripts\generate_realestate_pdf.py") | Where-Object { Test-Path $_ } | Select-Object -First 1
+```
+
+**If the script exists at either path:** Use that exact path in Step 5.
 **If the script does not exist:** Generate the PDF inline using ReportLab (follow all steps and build the PDF generation code dynamically).
 
 ### STEP 2: SCAN FOR ANALYSIS FILES
@@ -234,10 +248,26 @@ Assemble all extracted data into a structured JSON payload for the PDF generator
 
 ### STEP 5: GENERATE THE PDF
 
-Run the PDF generation script:
+Run the PDF generation script at the path you discovered in Step 1. Use whichever location existed:
 
+POSIX (Cowork plugin install):
+```bash
+python3 "$CLAUDE_PLUGIN_ROOT/skills/realestate/scripts/generate_realestate_pdf.py"
+```
+
+POSIX (Claude Code user install):
 ```bash
 python3 ~/.claude/skills/realestate/scripts/generate_realestate_pdf.py
+```
+
+Windows PowerShell (Cowork plugin install):
+```powershell
+python "$env:CLAUDE_PLUGIN_ROOT\skills\realestate\scripts\generate_realestate_pdf.py"
+```
+
+Windows PowerShell (Claude Code user install):
+```powershell
+python "$HOME\.claude\skills\realestate\scripts\generate_realestate_pdf.py"
 ```
 
 **If the script does not exist**, generate the PDF inline using Python and ReportLab. The inline script must produce a PDF with the following sections:
