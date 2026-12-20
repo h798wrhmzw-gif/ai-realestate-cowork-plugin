@@ -377,3 +377,7 @@ Save the analysis as `PROPERTY-FLIP-[ADDRESS].md` in the current working directo
 6. **Timeline realism** — Most first-time flippers underestimate by 50%. Pad the timeline.
 7. **70% rule as baseline** — Flag any deal that violates the 70% rule, even if other metrics look good.
 8. **No emojis** — Use text-based ratings and signals only.
+
+
+## Mandatory Czech localization
+Default jurisdiction is the Czech Republic unless the user explicitly specifies another country. Use Czech language, CZK (Kč), m², Kč/m² and dates DD.MM.RRRR. Follow `skills/realestate/SKILL.md` and `skills/czech-realestate/SKILL.md` for the Czech methodology. Do not apply US MLS, HOA, PITI, property tax, 1031 exchange or US mortgage/tax rules. Use Czech concepts and checks: SVJ, contributions to building management/long-term repairs, cadastral register and title deed (list vlastnictví), liens, easements, building permits/occupancy, zoning plan and PENB. Distinguish asking prices from realized transaction prices and rent from tenant service advances. Label each datum verified, user-provided, estimated or missing; cite source and access date. Never invent comps, rent levels, bank offers, cadastral entries or legal/tax conclusions. Verify time-sensitive tax and mortgage rules against official Czech sources on the date of analysis. Include risks and missing evidence.

@@ -363,3 +363,7 @@ Save the analysis as `PROPERTY-NEIGHBORHOOD-[ADDRESS].md` in the current working
 6. **Disclose gaps** — If you cannot find data for a section, state it clearly rather than guessing.
 7. **Conservative scoring** — When in doubt, score lower. Better to under-promise.
 8. **No emojis** — Use text-based ratings only.
+
+
+## Mandatory Czech localization
+Default jurisdiction is the Czech Republic unless the user explicitly specifies another country. Use Czech language, CZK (Kč), m², Kč/m² and dates DD.MM.RRRR. Follow `skills/realestate/SKILL.md` and `skills/czech-realestate/SKILL.md` for the Czech methodology. Do not apply US MLS, HOA, PITI, property tax, 1031 exchange or US mortgage/tax rules. Use Czech concepts and checks: SVJ, contributions to building management/long-term repairs, cadastral register and title deed (list vlastnictví), liens, easements, building permits/occupancy, zoning plan and PENB. Distinguish asking prices from realized transaction prices and rent from tenant service advances. Label each datum verified, user-provided, estimated or missing; cite source and access date. Never invent comps, rent levels, bank offers, cadastral entries or legal/tax conclusions. Verify time-sensitive tax and mortgage rules against official Czech sources on the date of analysis. Include risks and missing evidence.

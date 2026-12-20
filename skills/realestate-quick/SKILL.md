@@ -225,3 +225,7 @@ If the user passes multiple addresses (e.g., `/realestate quick 123 Main St, 456
 - "Fixer-upper in an A neighborhood. ARV comps support $520K after $40K rehab. Strong BRRRR candidate."
 
 **DISCLAIMER: For educational/research purposes only. Not financial or investment advice. All estimates are AI-generated approximations. Always verify with licensed real estate professionals before making any decisions.**
+
+
+## Mandatory Czech localization
+Default jurisdiction is the Czech Republic unless the user explicitly specifies another country. Use Czech language, CZK (Kč), m², Kč/m² and dates DD.MM.RRRR. Follow `skills/realestate/SKILL.md` and `skills/czech-realestate/SKILL.md` for the Czech methodology. Do not apply US MLS, HOA, PITI, property tax, 1031 exchange or US mortgage/tax rules. Use Czech concepts and checks: SVJ, contributions to building management/long-term repairs, cadastral register and title deed (list vlastnictví), liens, easements, building permits/occupancy, zoning plan and PENB. Distinguish asking prices from realized transaction prices and rent from tenant service advances. Label each datum verified, user-provided, estimated or missing; cite source and access date. Never invent comps, rent levels, bank offers, cadastral entries or legal/tax conclusions. Verify time-sensitive tax and mortgage rules against official Czech sources on the date of analysis. Include risks and missing evidence.
