@@ -1,3 +1,9 @@
+> **Czech-market fork:** This fork is being localized as the **Czech Real Estate Investment Analyst**. The default market is the Czech Republic (CZK, m², Czech mortgages, rental tax treatment, SVJ, cadastral and legal/technical due diligence). The main orchestrator is `skills/realestate/SKILL.md`; the localization reference is `skills/czech-realestate/SKILL.md`. The original upstream project remains unchanged.
+>
+> **Install this fork in Claude Cowork:** add marketplace `h798wrhmzw-gif/ai-realestate-cowork-plugin`, then install `ai-realestate@ai-realestate-marketplace`. Follow the installation flow in `INSTALL-COWORK.md`.
+>
+> ---
+>
 <p align="center">
   <img src=".github/banner.svg" alt="AI Real Estate Analyst — Claude Code Skill" width="900"/>
 </p>
