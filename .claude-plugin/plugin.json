@@ -1,23 +1,23 @@
 {
   "name": "ai-realestate",
-  "version": "1.0.0",
-  "description": "AI-powered real estate analyst — analyze properties, project rental income, evaluate investments, generate listings, and produce client-ready PDF reports. Includes 15 skills and 5 parallel research subagents covering comps, rental, neighborhood, investment scenarios, and market conditions.",
+  "version": "2.0.0",
+  "description": "Czech Real Estate Investment Analyst — localized property research and investment analysis for the Czech Republic. 15 workflows and 5 research agents adapted for CZK, m², Czech mortgages, rental economics, taxes, SVJ, cadastral and legal/technical due diligence.",
   "keywords": [
     "real-estate",
+    "Czech-Republic",
     "property-analysis",
     "investment",
-    "comps",
-    "rental",
+    "rental-yield",
+    "cash-flow",
     "mortgage",
-    "BRRRR",
-    "flip",
-    "MLS",
-    "PDF-report"
+    "SVJ",
+    "cadastre",
+    "due-diligence"
   ],
   "author": {
-    "name": "zubair-trabzada (Claude Code skill author)"
+    "name": "Czech Real Estate Investment Analyst"
   },
-  "homepage": "https://github.com/zubair-trabzada/ai-realestate-claude",
-  "repository": "https://github.com/zubair-trabzada/ai-realestate-claude",
+  "homepage": "https://github.com/h798wrhmzw-gif/ai-realestate-cowork-plugin",
+  "repository": "https://github.com/h798wrhmzw-gif/ai-realestate-cowork-plugin",
   "license": "MIT"
 }
