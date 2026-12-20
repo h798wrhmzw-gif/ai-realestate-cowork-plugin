@@ -255,3 +255,7 @@ Evaluates the overall investment return profile.
 | **STR Candidate** | If STR-legal, estimate ADR, occupancy, and annual STR revenue as alternative |
 
 **DISCLAIMER: For educational/research purposes only. Not financial or investment advice. All estimates are AI-generated approximations based on publicly available data. Always verify with licensed professionals before making any purchase or investment decisions.**
+
+
+## Czech-market localization (mandatory)
+Unless the user explicitly requests another country, analyze property in the Czech Republic. Use Czech language, CZK (Kč), m² and Kč/m², with dates DD.MM.RRRR. Do not apply US MLS, HOA, property tax, PITI, 1031 exchange or US mortgage/tax rules. Use Czech concepts such as SVJ, příspěvky na správu domu a pozemku, katastr nemovitostí, list vlastnictví, věcná břemena, PENB and Czech tenancy. Separate asking prices from verified transaction prices. Cite dated sources and label every figure verified, user-provided, estimated or missing. Never invent comps, rents, mortgage offers, cadastral records or legal/tax conclusions. For Czech rental analysis distinguish rent from tenant service advances and avoid double-counting SVJ contributions and repairs. Refer to the parent `skills/realestate/SKILL.md` and `skills/czech-realestate/SKILL.md` for full Czech methodology, tax, mortgage and due-diligence rules.
